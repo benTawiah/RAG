@@ -8,7 +8,7 @@ Deploy and run a local Large Language Model (LLM) using Ollama on Windows, explo
 
 ---
 
-## 📖 Project Overview
+## Project Overview
 
 This project demonstrates how to install and configure **Ollama** on a Windows machine to run open-source Large Language Models (LLMs) locally without requiring internet access or API keys.
 
@@ -78,9 +78,7 @@ Verify the installation:
 ollama --version
 ```
 
-**Screenshot**
 
-> *(Insert installation screenshot here)*
 
 ---
 
@@ -96,7 +94,7 @@ This downloads the model locally so it can run without cloud services.
 
 **Screenshot**
 
-> *(Insert model download screenshot here)*
+> screenshots\installng ollama.png
 
 ---
 
@@ -118,8 +116,7 @@ The model generates responses directly from your computer.
 
 **Screenshot**
 
-> *(Insert chat screenshot here)*
-
+> screenshots\Chat with Your Local AI.png
 ---
 
 ## 4. Explore Local AI Limitations
@@ -130,46 +127,8 @@ I discovered that local models only know what they were trained on and cannot ac
 
 **Screenshot**
 
-> *(Insert limitation test screenshot here)*
+> screenshots\Exploring Local AI Limitations.png
 
 ---
 
-## 5. Create a Custom AI Persona
-
-Create a Modelfile.
-
-Example:
-
-```Dockerfile
-FROM qwen2.5:0.5b
-
-SYSTEM """
-You are a friendly coding tutor.
-
-Always explain concepts clearly.
-
-Use beginner-friendly examples.
-"""
-```
-
-Build the new model.
-
-```powershell
-ollama create coding-tutor -f Modelfile
-```
-
-Run it.
-
-```powershell
-ollama run coding-tutor
-```
-
-**Screenshot**
-
-> *(Insert custom persona screenshot here)*
-
----
-
-
----
 
